@@ -1,0 +1,21 @@
+order_id,date,product,category,region,qty,unit_price,discount,revenue
+1001,2025-01-01,Notebook,Stationery,North,5,150.0,0.1,675.0
+1002,2025-01-08,Pen Set,Stationery,East,10,90.0,0.0,900.0
+1003,2025-01-15,Desk Chair,Furniture,West,2,4500.0,0.15,7650.0
+1004,2025-01-22,Mouse,Accessories,South,8,700.0,0.05,5320.0
+1005,2025-01-29,Keyboard,Accessories,North,6,1200.0,0.0,7200.0
+1006,2025-02-05,Notebook,Stationery,East,4,150.0,0.05,570.0
+1007,2025-02-12,Mouse,Stationery,West,7,700.0,0.0,4900.0
+1008,2025-02-19,Pen Set,Furniture,South,3,90.0,0.1,243.0
+1009,2025-02-26,Keyboard,Accessories,North,9,1200.0,0.0,10800.0
+1010,2025-03-05,Desk Chair,Accessories,East,1,4500.0,0.2,3600.0
+1011,2025-03-12,Notebook,Stationery,West,6,150.0,0.0,900.0
+1012,2025-03-19,Mouse,Stationery,South,5,700.0,0.05,3325.0
+1013,2025-03-26,Pen Set,Furniture,North,2,90.0,0.0,180.0
+1014,2025-04-02,Desk Chair,Accessories,East,4,4500.0,0.15,15300.0
+1015,2025-04-09,Keyboard,Accessories,West,8,1200.0,0.05,9120.0
+1016,2025-04-16,Notebook,Stationery,South,3,150.0,0.0,450.0
+1017,2025-04-23,Mouse,Stationery,North,7,700.0,0.0,4900.0
+1018,2025-04-30,Pen Set,Furniture,East,6,90.0,0.1,486.0
+1019,2025-05-07,Keyboard,Accessories,West,5,1200.0,0.0,6000.0
+1020,2025-05-14,Desk Chair,Accessories,South,2,4500.0,0.15,7650.0
